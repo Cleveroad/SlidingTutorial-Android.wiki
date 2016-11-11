@@ -21,4 +21,3 @@ All you need to do is:
 <br>1. Create background designs for each screen of your tutorial (assistance with <a href="https://www.cleveroad.com/services/design/mobile-design">mobile design</a>)
 <br>2. Create icons for each screen of your tutorial
 <br>3. Follow the instructions in [Quick Start](https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Quick-Start) guide
-[![Awesome](https://github.com/Cleveroad/SlidingTutorial-Android/raw/master/images/logo-footer.png)](https://www.cleveroad.com/?utm_source=github&utm_medium=label&utm_campaign=contacts)
