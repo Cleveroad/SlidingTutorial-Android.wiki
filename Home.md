@@ -18,6 +18,7 @@ Read our <strong><a href="https://www.cleveroad.com/blog/case-study-sliding-tuto
 Applied parallax effects will make your product presentation look like Google apps tutorial.
 
 All you need to do is:
-<br>1. Create background designs for each screen of your tutorial (assistance with <a href="https://www.cleveroad.com/services/design/mobile-design">mobile design</a>)
-<br>2. Create icons for each screen of your tutorial
-<br>3. Follow the instructions in [Quick Start](https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Quick-Start) guide
+
+1. Create background designs for each screen of your tutorial (assistance with <a href="https://www.cleveroad.com/services/design/mobile-design">mobile design</a>)
+2. Create icons for each screen of your tutorial
+3. Follow the instructions in [Quick Start](https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Quick-Start) guide
