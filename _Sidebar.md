@@ -2,10 +2,12 @@
 
 [Quick Start]
 
-* [Configuring your tutorial with TutorialOptions]
-* Two
-* Three
+* [Configure your tutorial with TutorialOptions]
+* [Configure Page Indicator]
+* [Configure Tutorial Pages]
 
 [Home]: ../wiki
 [Quick Start]: ../wiki/Quick-Start
-[Configuring your tutorial with TutorialOptions]: ../wiki/Configuring-your-tutorial-with-TutorialOptions
+[Configure your tutorial with TutorialOptions]: ../wiki/Configure-your-tutorial-with-TutorialOptions
+[Configure Page Indicator]: ../wiki/Configure-Page-Indicator
+[Configure Tutorial Pages]: 
