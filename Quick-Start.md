@@ -15,7 +15,7 @@ getFragmentManager()
 	.commit();
 ```
 
-If you're using support fragments, here you go:
+If your fragments extended from `android.support.v4.app.Fragment` class, here you go:
 
 ```java
 final TutorialSupportFragment tutorialFragment = TutorialSupportFragment.newInstance(tutorialOptions);
