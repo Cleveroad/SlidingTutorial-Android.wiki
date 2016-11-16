@@ -41,7 +41,7 @@ You can specify custom tutorial layout. All you need is:
 
 You must always specify `ViewPager`. All other views are optional.
 
-[Configuring your tutorial with TutorialOptions]: ../../wiki/Configuring-your-tutorial-with-TutorialOptions
+[Configuring your tutorial with TutorialOptions]: https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Configure-your-tutorial-with-TutorialOptions
 [OnTutorialPageChangeListener]: https://github.com/Cleveroad/SlidingTutorial-Android/blob/master/lib/src/main/java/com/cleveroad/slidingtutorial/OnTutorialPageChangeListener.java
 [here]: https://github.com/Cleveroad/SlidingTutorial-Android/blob/master/lib/src/main/res/layout/st_fragment_presentation.xml
 [this getters]: https://github.com/Cleveroad/SlidingTutorial-Android/blob/master/lib/src/main/java/com/cleveroad/slidingtutorial/TutorialFragment.java#L182-L205
