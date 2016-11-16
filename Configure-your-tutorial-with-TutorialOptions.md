@@ -46,4 +46,5 @@ Method | Required | Description
 
 <sup>2</sup> - if you will not specify an indicator options then default options will be used: a circle indicator with size of elements and spaces of `4dp`.
 
-[Configuring Page Indicator]: https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Configure-Page-Indicator[Configuring Pages]: https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Configure-Tutorial-Pages
+[Configuring Page Indicator]: https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Configure-Page-Indicator
+[Configuring Pages]: https://github.com/Cleveroad/SlidingTutorial-Android/wiki/Configure-Tutorial-Pages
