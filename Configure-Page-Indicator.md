@@ -1,7 +1,7 @@
 Instances of `IndicatorOptions` class hold settings for page indicator. To create a new instance of this class you should do this:
 
 ```java
-final IndicatorOptions indicatorOptions = IndicatorOptions.newBuilder(this)
+final IndicatorOptions indicatorOptions = IndicatorOptions.newBuilder(context)
 	.setElementSize(...)
 	.setElementSizeRes(...)
 	.setElementSpacing()
