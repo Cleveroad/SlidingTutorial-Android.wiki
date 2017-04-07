@@ -1,7 +1,7 @@
 First, add gradle dependency into your build.gradle:
 ```groovy
 dependencies {
-    compile 'com.cleveroad:slidingtutorial:1.0.7'
+    compile 'com.cleveroad:slidingtutorial:1.0.8'
 }
 ``` 
 
