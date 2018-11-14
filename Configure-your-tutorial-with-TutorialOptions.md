@@ -10,6 +10,7 @@ final TutorialOptions tutorialOptions = TutorialFragment.newTutorialOptionsBuild
 	.setTutorialPageProvider(...)
 	.setOnSkipClickListener(...)
 	.setPageTransformer(...)
+        .setNoRollBack(...)
 	.build();
 ```
 
@@ -25,6 +26,7 @@ final TutorialOptions tutorialOptions = TutorialSupportFragment.newTutorialOptio
 	.setTutorialPageProvider(...)
 	.setOnSkipClickListener(...)
 	.setPageTransformer(...)
+        .setNoRollBack(...)
 	.build();
 ```
 
