@@ -43,6 +43,7 @@ Method | Required | Description
 `setTutorialPageProvider` | Yes | Set a custom tutorial pages provider. See [Configuring Pages] for more details.
 `setOnSkipClickListener` | No | Set a click listener for `Skip` button.
 `setPageTransformer` | No | Set a custom instance of `PageTransformer` class. Sliding Tutorial library built on top of `ViewPager`. If you want to specify your custom page transformer, pass it here.
+`setNoRollBack` | No | If you want to avoid scrolling back set this flag true
 
 <sup>1</sup> - if you will not specify an array of colors then transparent color will be used by default.
 
